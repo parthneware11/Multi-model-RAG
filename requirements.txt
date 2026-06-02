@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+faiss-cpu
+langchain
+openai
+python-dotenv
+numpy
+pydantic
+requests
+streamlit
